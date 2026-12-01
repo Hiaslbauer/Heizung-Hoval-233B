@@ -12,6 +12,9 @@ Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit
 > **Firmware-Download:** [Komplettabbild V0.8.4.1 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md).
 > Unabhängiges Projekt, kein offizielles Hoval-Produkt.
 
+> [!TIP]
+> **In Arbeit:** Eine eigene Version für **Hoval TopTronic-T / EbV THETA T2B** (mit Raumstation RS-T bzw. RFF-T) ist in Entwicklung und folgt in Kürze.
+
 **Inhalt:** [Funktionen](#funktionen) · [Bildschirmansichten](#bildschirmansichten) · [Kompatibilität](#verwandte-regler-und-kompatibilität) · [Hardware](#hardware) · [Installation und Handbücher](#installation-und-handbücher) · [Projekt unterstützen](#projekt-unterstützen)
 
 ## Funktionen
@@ -135,6 +138,8 @@ Das Projekt untersucht den RS-485-Datenbus der EbV-GAMMA-Reglerfamilie. Die folg
 | Oertli | GAMMA 2233BK / 2233 BK | Verwandter Mehrkesselregler mit RS-10; nicht getestet |
 
 Hersteller- und Firmwarevarianten können sich bei Datenblöcken, Parameterzuordnung und Schreibbefehlen unterscheiden. Die Liste ist keine Freigabe für unveränderten Betrieb an anderen Reglern. Erfahrungsberichte mit genauer Typbezeichnung und Firmwareversion helfen bei der Prüfung weiterer Geräte.
+
+**Hinweis:** Die THETA-Reihe (z. B. Hoval TopTronic-T, EbV T2B) nutzt ein anderes Busprotokoll als GAMMA und wird von dieser Version nicht unterstützt. Eine eigene Version dafür ist in Arbeit.
 
 ## Hardware
 
