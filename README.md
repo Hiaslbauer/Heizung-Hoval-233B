@@ -13,7 +13,9 @@ Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit
 > Unabhängiges Projekt, kein offizielles Hoval-Produkt.
 
 > [!TIP]
-> **In Arbeit:** Eine eigene Version für **Hoval TopTronic-T / EbV THETA T2B** (mit Raumstation RS-T bzw. RFF-T) ist in Entwicklung und folgt in Kürze.
+> **In Arbeit: Version für Hoval TopTronic-T / EbV THETA T2B** (mit Raumstation RS-T bzw. RFF-T)
+> Gleicher Funktionsumfang wie bei der 233B: Web-App, Handy-Ansicht, MQTT für Home Assistant und ioBroker und **Nachbildung der Raumstation**, z. B. mit Shelly-Temperatursensoren statt einer RS-T. Dazu kommen **deutlich mehr einstellbare Parameter** und ein **wesentlich schnellerer Bus**, also flottere Anzeige und Reaktion.
+> 🍺 **Du hast eine TopTronic-T oder T2B?** [Lad mich auf ein Bier ein](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ThomasTemmel%40gmx.at&item_name=Lad+mich+auf+ein+Bier+ein+-+TopTronic-T+T2B&currency_code=EUR), damit die Version schneller fertig wird.
 
 **Inhalt:** [Funktionen](#funktionen) · [Bildschirmansichten](#bildschirmansichten) · [Kompatibilität](#verwandte-regler-und-kompatibilität) · [Hardware](#hardware) · [Installation und Handbücher](#installation-und-handbücher) · [Projekt unterstützen](#projekt-unterstützen)
 
