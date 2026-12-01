@@ -1,0 +1,7 @@
+*.bin
+*.tar
+*.tar.gz
+*.key
+*.pem
+*.log
+.env
