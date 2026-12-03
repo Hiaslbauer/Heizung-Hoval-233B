@@ -12,6 +12,9 @@ Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit
 > **Firmware-Download:** [Komplettabbild V0.8.4.1 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md).
 > Unabhängiges Projekt, kein offizielles Hoval-Produkt.
 
+> [!WARNING]
+> **Nutzung auf eigene Gefahr – keine Haftung.** Eingriffe in Heizungsregler, RS-485-Bus und Router-Firmware erfolgen auf eigene Verantwortung. Ich übernehme keine Haftung für Schäden an Heizung, Hardware oder Gebäude, Folgeschäden oder Datenverlust und keine Gewährleistung für Funktion oder Eignung. Details im [Haftungsausschluss](HAFTUNGSAUSSCHLUSS.md).
+
 > [!TIP]
 > **In Arbeit: Version für Hoval TopTronic-T / EbV THETA T2B** (mit Raumstation RS-T bzw. RFF-T)
 > Gleicher Funktionsumfang wie bei der 233B: Web-App, Handy-Ansicht, MQTT für Home Assistant und ioBroker und **Nachbildung der Raumstation**, z. B. mit Shelly-Temperatursensoren statt einer RS-T. Dazu kommen **deutlich mehr einstellbare Parameter** und ein **wesentlich schnellerer Bus**, also flottere Anzeige und Reaktion.
@@ -178,4 +181,4 @@ Ein freiwilliger Beitrag enthält keinen Freischaltcode. Wie die 30-€-Unterst�
 
 ---
 
-© 2026 Thomas Temmel · Unabhängiges Projekt, kein offizielles Hoval-Produkt · [Copyright und Nutzungsrechte](COPYRIGHT.md) · [Drittanbieter und Lizenzhinweise](THIRD_PARTY_NOTICES.md)
+© 2026 Thomas Temmel · Unabhängiges Projekt, kein offizielles Hoval-Produkt · [Haftungsausschluss](HAFTUNGSAUSSCHLUSS.md) · [Copyright und Nutzungsrechte](COPYRIGHT.md) · [Drittanbieter und Lizenzhinweise](THIRD_PARTY_NOTICES.md)
