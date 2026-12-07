@@ -6,10 +6,10 @@
 
 Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit direkter UART-/RS485-Anbindung. Mit MQTT für ioBroker und Home Assistant.
 
-**Version V0.8.4.1** · Thomas Temmel
+**Version V0.9.0** · Thomas Temmel
 
 > [!NOTE]
-> **Firmware-Download:** [Komplettabbild V0.8.4.1 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md).
+> **Firmware-Download:** [Komplettabbild V0.9.0 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md).
 > Unabhängiges Projekt, kein offizielles Hoval-Produkt.
 
 > [!WARNING]

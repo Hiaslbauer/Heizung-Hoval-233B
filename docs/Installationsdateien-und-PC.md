@@ -4,11 +4,11 @@ Ist die Heizungssoftware bereits installiert, mit dem Erstzugang auf Seite 6 for
 
 ## Firmware-Datei entpacken
 
-Das Installationspaket auf dem PC entpacken. Für die Erstinstallation die **BIN-Datei** verwenden. Sie enthält das Betriebssystem, die Heizungssoftware und die erforderlichen Grundeinstellungen.
+Die Firmware-Datei unter [Releases](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) herunterladen. Für die Erstinstallation die **BIN-Datei** verwenden. Sie enthält das Betriebssystem, die Heizungssoftware und die erforderlichen Grundeinstellungen.
 
-Firmware-Datei für GL-MT300N-V2:
+Firmware-Datei für GL-MT300N-V2 (Version V0.9.0):
 
-OpenWrt-20261201-061748-komplettabbild-glinet-gl-mt300n-v2.bin
+Hoval233B-V0.9.0-glinet-gl-mt300n-v2-komplettabbild.bin
 
 ## PC nur für das Flashen vorbereiten
 
@@ -20,6 +20,8 @@ OpenWrt-20261201-061748-komplettabbild-glinet-gl-mt300n-v2.bin
 
 > Diese manuelle Einstellung gilt **nur für den Bootloader**. Nach dem Einspielen unbedingt wieder auf **Automatisch (DHCP)** stellen. Der normale Einrichtungszugang benötigt keine feste PC-Adresse.
 
-Die vollständige BIN hat 16.449.536 Bytes. Optional kann die Prüfsumme über PowerShell mit **Get-FileHash** und dem Dateipfad geprüft und mit der SHA-256-Datei verglichen werden.
+Die vollständige BIN hat 16.449.536 Bytes. Optional kann die Prüfsumme über PowerShell mit **Get-FileHash** und dem Dateipfad geprüft und mit der SHA-256 aus der Release-Beschreibung verglichen werden:
+
+`11ba28acffbe2dce45d16d358f7ac5fbbc30aac09e52706dadb8d2594c5a606a`
 
 [Projektstartseite](../README.md) · [Installationsübersicht](Home.md)
