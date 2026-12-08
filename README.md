@@ -4,6 +4,8 @@
 
 **Heizungsübersicht und Steuerung für Hoval TopTronic 233B / Gamma / RS-10.**
 
+Für die **EbV-GAMMA-Reglerfamilie**: EBV Gamma 2B / 23B / 233B, auch als **Hoval TopTronic 233B**, **ROTEX Gamma**, **Intercal RG** und **Oertli** gebaut. Getestet an Hoval TopTronic 233B mit RS-10, siehe [Kompatibilität](#verwandte-regler-und-kompatibilität).
+
 Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit direkter UART-/RS485-Anbindung. Mit MQTT für ioBroker und Home Assistant.
 
 **Version V0.9.0** · Thomas Temmel
